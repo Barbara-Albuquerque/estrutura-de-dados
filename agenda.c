@@ -25,7 +25,7 @@ void inicializar_agenda (Agenda *nome_da_agenda)
 
 void ordernar_agenda(Agenda *nome_da_agenda)
 {
-    
+    //ordenar por ordem alfabetica
 }
 void adicionar_contato(Agenda *nome_da_agenda)
 {
@@ -41,6 +41,7 @@ void adicionar_contato(Agenda *nome_da_agenda)
     fgets(nome_da_agenda->contatos[posicao_novo_ctt].número_celular, BUFFER-1, stdin);
 
     nome_da_agenda->contatos_existentes++;
+    ordernar_agenda(nome_da_agenda);
     printf("\n-- Contato adicionado com sucesso. --\n");
     
 }
